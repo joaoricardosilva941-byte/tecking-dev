@@ -1,0 +1,8 @@
+{
+  "name": "tecking-dev-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": { "build": "node prepare.mjs" }
+}
